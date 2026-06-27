@@ -1,0 +1,16 @@
+PORT SCAN REPORT
+==================================================
+Target     : localhost
+IP Address : 127.0.0.1
+Port Range : 1 to 1024
+Scan Start : 2026-06-27 13:24:39
+Scan End   : 2026-06-27 13:41:49
+==================================================
+
+OPEN PORTS FOUND:
+--------------------------------------------------
+  Port   135 OPEN  — Unknown Service
+  Port   445 OPEN  — Unknown Service
+
+--- Security Note ---
+Open ports are potential entry points. Review each.
